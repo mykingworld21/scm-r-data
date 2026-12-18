@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-18",
- "headline": "SCML has no revenue until first coal, and first coal depends on land, clearances and funding that are largely outside its control. Risks 1 and 2 need board attention now.",
+ "headline": "SCML has no revenue until first coal, and first coal depends on land and on funding that are largely outside its control. Risks 1, 2 and 3 need board attention now.",
  "kpis": [
   [
    "~24 mo",
@@ -13,6 +13,41 @@
   ]
  ],
  "whatsnew": [
+  {
+   "date": "2026-12-18",
+   "title": "Funding risk raised to Critical",
+   "text": "ICRA's July 2026 review of EMIL shows interest cover of 0.9x and debt at 13 times operating profit, with about Rs 1,800 cr of capex planned for Subhadra. This is weaker than the January CRISIL figures used before.",
+   "risk": 3,
+   "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/144774"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Final forest clearance was already granted",
+   "text": "Correction: Stage-II forest clearance for Subhadra was granted on 24 Jan 2025. The risk now covers compliance with the clearance conditions only, and is downgraded to Medium.",
+   "risk": 5,
+   "url": "https://forestsclearance.nic.in/timeline.aspx?pid=FP/OR/MIN/150133/2021"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "NGT order on Talcher coal dust",
+   "text": "On 8 Dec 2026 the NGT asked CPCB to respond on uncovered coal wagons. East Coast Railway says MCL ignored repeated directions. Next hearing 3 Mar 2027.",
+   "risk": 4,
+   "url": "https://thereader.ai/news/environment/ngt-seeks-cpcb-reply-on-coal-dust-pollution-in-talcher-6b23de794758ec3c2edc8ce5"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Supreme Court tightens consent rules in Odisha",
+   "text": "An 18 Nov 2026 judgment made Gram Sabha and 80% family consent mandatory for acquisitions for private companies. Its direct effect on MCL's land is unclear, but it raises the bar on consent.",
+   "risk": 2,
+   "url": "https://countercurrents.org/2026/11/supreme-court-quashes-land-acquisition-for-dalmia-cements-mining-project-in-odisha-holds-prior-gram-sabha-consent-mandatory-in-scheduled-areas/"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Coal demand has recovered",
+   "text": "Coal India's offtake is up 9.2% for Apr-Nov 2026, which eases the near-term offtake risk.",
+   "risk": 6,
+   "url": "https://www.psuconnect.in/psu-news/coal-india-november-2026-production-rises-4-7-to-71-2-mt-offtake-grows-8-9"
+  },
   {
    "date": "2026-12-18",
    "title": "Live updates switched on",
@@ -45,11 +80,11 @@
    "https://forestsclearance.nic.in/writereaddata/RO_App_Inprinciple/051220231Stage-Iletterdated05122023.pdf"
   ],
   "parl": [
-   "Parliament answer AU1724",
+   "Lok Sabha answer AU1724, 10 Dec 2025",
    "https://eparlib.sansad.in/bitstream/123456789/3019150/1/AU1724_Oyupcr.pdf"
   ],
   "gem": [
-   "Global Energy Monitor: Subhadra Coal Mine",
+   "Global Energy Monitor: Subhadra Coal Mine (lags official records)",
    "https://www.gem.wiki/Subhadra_Coal_Mine"
   ],
   "print": [
@@ -69,7 +104,7 @@
    "https://reporterstoday.com/mcl-to-prepare-project-wise-rehab-plans/"
   ],
   "bandha": [
-   "Land Conflict Watch: Bandha block",
+   "Land Conflict Watch: Bandha block (Hindalco block, EMIL is MDO)",
    "https://www.landconflictwatch.org/conflicts/coal-mining-displacement-and-forest-rights-contestations-around-the-bandha-coal-block-in-singrauli"
   ],
   "ngt": [
@@ -95,6 +130,38 @@
   "dgms": [
    "DGMS safety alert, Jayant OCP",
    "https://www.dgms.gov.in/writereaddata/UploadFile/01_Safetyalert_Jayant_12032026.pdf"
+  ],
+  "icra": [
+   "ICRA rating rationale for EMIL, 31 Jul 2026",
+   "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/144774"
+  ],
+  "fctl": [
+   "Forest clearance timeline: Subhadra OCP (Stage-II 24 Jan 2025)",
+   "https://forestsclearance.nic.in/timeline.aspx?pid=FP/OR/MIN/150133/2021"
+  ],
+  "mclfc": [
+   "MCL forest clearance register",
+   "https://www.mahanadicoal.in/Environment/eforestcleareance.php"
+  ],
+  "insta": [
+   "InstaFinancials: SCML (balance sheet to 31 Mar 2026)",
+   "https://www.instafinancials.com/company/subhadra-coal-mining-limited/U14290WB2022PLC253656"
+  ],
+  "ngt2": [
+   "The Reader: NGT order of 8 Dec 2026 on Talcher coal dust",
+   "https://thereader.ai/news/environment/ngt-seeks-cpcb-reply-on-coal-dust-pollution-in-talcher-6b23de794758ec3c2edc8ce5"
+  ],
+  "hans": [
+   "The Hans India: villagers halt two coal mines, 18 Nov 2026",
+   "https://www.thehansindia.com/odisha/protesting-villagers-halt-two-coal-mines-1143192"
+  ],
+  "sc": [
+   "Countercurrents: Supreme Court on Gram Sabha consent, 18 Nov 2026",
+   "https://countercurrents.org/2026/11/supreme-court-quashes-land-acquisition-for-dalmia-cements-mining-project-in-odisha-holds-prior-gram-sabha-consent-mandatory-in-scheduled-areas/"
+  ],
+  "cilnov": [
+   "PSU Connect: Coal India Nov 2026 production and offtake",
+   "https://www.psuconnect.in/psu-news/coal-india-november-2026-production-rises-4-7-to-71-2-mt-offtake-grows-8-9"
   ]
  },
  "risks": [
@@ -112,10 +179,10 @@
    "facts": [
     "Jan 2023: MCL said the project was \"advancing towards production\"",
     "Jun 2025: MCL expected operations by end of FY 2025-26",
-    "Parliament answer: expected in FY 2027-28",
+    "Lok Sabha answer (10 Dec 2025): expected in FY 2027-28",
     "CRISIL (Jan 2026): extraction in late FY27 or early FY28",
-    "Global Energy Monitor: planned start 2029, \"pre-permit\" status",
-    "Dec 2026: no report of first coal",
+    "ICRA (Jul 2026) gives no commissioning date and expects negative free cash flow for a few years until the new assets ramp up",
+    "Dec 2026: no public report of first coal",
     "Rs 115 cr IDFC First Bank charge on SCML since Jun 2022"
    ],
    "kri": [
@@ -133,9 +200,10 @@
     "ob",
     "parl",
     "crisil",
-    "gem",
+    "icra",
     "tofler"
-   ]
+   ],
+   "changed": "2026-12-18"
   },
   {
    "id": 2,
@@ -152,9 +220,11 @@
     "10 villages inside the block: Kankarei, Pirakhaman, Balichandrapur, Raijharan, Kaunsidhipa, Golagadia, Chhotabereni, Kumunda, Bhalugadia, Baghuabol",
     "About 1,853 project-affected families; 697 ha of private land in the lease",
     "R&R under the RFCTLARR Act, 2013",
-    "Nov 2026: Kalamchhuin villagers stopped MCL's Hingula and Balram mines, costing about 60,000 t a day; MCL offered about 950 jobs and Rs 25 lakh per family instead of land",
+    "Nov 2026: Kalamchhuin villagers stopped MCL's Hingula and Balram mines (over 60,000 t a day). Their land was acquired over 20 years ago and they still have not been resettled. No resolution reported as of mid-Dec 2026",
+    "MCL could not find state land for about 1,100 families and offered Rs 25 lakh cash per family, which the villagers rejected",
     "Sep 2026: RPDAC ordered project-wise R&R master plans for Angul",
-    "Bandha (EMIL, Singrauli): excavation reportedly began with only about 30% compensated, leading to protests and a pending PIL"
+    "18 Nov 2026: the Supreme Court (Bibol Toppo v. State of Odisha) quashed a mining land acquisition for lack of Gram Sabha and 80% family consent. That case was an acquisition for a private company, and Subhadra's land is for MCL, a PSU, so the direct effect is unclear, but it raises the bar on consent in Odisha",
+    "Group precedent at Bandha (Hindalco's block, EMIL is MDO): excavation reportedly began with only about 30% compensated, leading to protests and a pending PIL"
    ],
    "kri": [
     "Hectares in physical possession compared with what the mine plan needs",
@@ -172,29 +242,32 @@
    "src": [
     "eia",
     "kal",
+    "hans",
     "rpdac",
+    "sc",
     "bandha"
-   ]
+   ],
+   "changed": "2026-12-18"
   },
   {
    "id": 3,
    "name": "Funding and the parent's balance sheet",
    "short": "Funding",
    "cat": "Financial",
-   "sev": "High",
-   "L": 3,
+   "sev": "Critical",
+   "L": 4,
    "I": 5,
-   "trend": "Stable",
+   "trend": "Worsening",
    "owner": "CFO",
-   "why": "SCML is thinly capitalised and depends on EMIL and on debt. EMIL is funding several large projects at once while its debt coverage is thin, so Subhadra competes for parent money.",
+   "why": "SCML is equity-light and depends on EMIL and on debt. ICRA's July 2026 review shows EMIL's interest cover below 1x and debt at 13 times operating profit, while it funds about Rs 4,600 cr of greenfield mines at once. Subhadra competes for that money.",
    "facts": [
-    "SCML paid-up capital Rs 10 lakh (authorised Rs 10 cr)",
-    "EMIL MDO capex Rs 4,500-5,000 cr over FY26-29 (Subhadra and Bandha)",
-    "EMIL FY25 consolidated PAT: minus Rs 13 cr",
-    "Interest coverage 1.85x; net cash accrual to adjusted debt 0.01x",
-    "CARE: interest coverage 0.87x in H1 FY25",
-    "Debt repayments Rs 600-650 cr a year against Rs 200-250 cr cash accrual",
-    "Other EMIL commitments: Rs 800-900 cr into Novel Jewels, Rs 500 cr into Aditya Birla Renewable"
+    "ICRA (Jul 2026): Subhadra capex about Rs 1,800 cr, within about Rs 4,600 cr of greenfield capex (Subhadra, Bandha, Amelia)",
+    "EMIL FY26 (provisional): operating income Rs 6,285 cr, PAT Rs 14.5 cr (FY25: minus Rs 165 cr)",
+    "Interest coverage 0.9x; total debt 13.0x OPBDITA (ICRA, FY26)",
+    "Free cash flow expected to stay negative for a few years until the new assets ramp up",
+    "EMIL net external debt was 16% of listed investments (Mar 2026); above 25% is a downgrade trigger",
+    "CRISIL (Jan 2026): AA-/Stable; interest cover 1.85x on CRISIL's adjusted basis",
+    "SCML paid-up capital: Rs 10 lakh at inception; InstaFinancials shows Rs 12.50 cr after the Mar 2026 filings (sources differ)"
    ],
    "kri": [
     "Undrawn committed funding against 12-month capex need",
@@ -207,10 +280,13 @@
     "Line up project-level debt so the project does not depend on short-term parent support"
    ],
    "src": [
-    "tofler",
+    "icra",
     "crisil",
-    "care"
-   ]
+    "care",
+    "insta",
+    "tofler"
+   ],
+   "changed": "2026-12-18"
   },
   {
    "id": 4,
@@ -225,9 +301,9 @@
    "why": "NGT orders for the whole coalfield, such as transport curbs, enclosed conveyors or production caps, could apply to Subhadra even though it is not a party. Breaching environmental clearance conditions can lead to closure orders.",
    "facts": [
     "Angul-Talcher has long been treated as a critically polluted cluster",
-    "Talcher AQI 312 on 22 Jan 2025, second-worst in India that day",
-    "Feb 2026: NGT notices to MCL, the state, CPCB, Odisha SPCB, the Angul Collector and East Coast Railway, including over uncovered coal transport",
-    "OA 1394/2024 (CPCB and SPCB) also active",
+    "OSPCB recorded AQI as high as 346 at Angul and Dera Chowk (Sep 2025 to Feb 2026)",
+    "8 Dec 2026: NGT eastern bench told CPCB to reply within two weeks on uncovered coal wagons. East Coast Railway says MCL failed to cover wagons despite repeated directions. Next hearing 3 Mar 2027",
+    "The petition seeks a ban on uncovered coal transport and environmental compensation",
     "EC (6 Mar 2024) requires continuous air monitoring, dust suppression and zero discharge of untreated water",
     "Mining will intersect the groundwater table",
     "717 Mm³ of overburden; internal dumps up to 184.5 m; external dump 88 m"
@@ -244,45 +320,49 @@
     "Track the NGT cases and prepare a response position"
    ],
    "src": [
+    "ngt2",
     "ngt",
     "eia",
     "parl"
-   ]
+   ],
+   "changed": "2026-12-18"
   },
   {
    "id": 5,
-   "name": "Forest clearance conditions and Stage-II",
-   "short": "Forest clearance",
+   "name": "Forest clearance conditions",
+   "short": "Forest conditions",
    "cat": "Regulatory",
-   "sev": "High",
-   "L": 3,
+   "sev": "Medium",
+   "L": 2,
    "I": 4,
-   "trend": "Unclear",
+   "trend": "Improving",
    "owner": "Head - Statutory Approvals",
-   "why": "Forest land cannot be handed over until Stage-II approval. The Stage-I conditions on streams and wildlife constrain water sourcing and the mine layout.",
+   "why": "Final (Stage-II) forest clearance was granted on 24 Jan 2025, so the approval itself is no longer a hurdle. What remains is compliance: the stream, wildlife and afforestation conditions can still stop work if they are breached.",
    "facts": [
-    "Stage-I (Dec 2023) covers 125.24 ha of forest land",
-    "The Singada Jhor stream must not be disturbed or used for mining, but the EIA names it as a water source",
+    "Stage-I 5 Dec 2023; Stage-II (final) 24 Jan 2025, for 125.24 ha of forest land",
+    "Compensatory afforestation due within 3 years of Stage-II, i.e. by about Jan 2028",
+    "The Singada Jhor stream must not be disturbed or used for mining, yet the EIA names it as a water source",
     "50 m buffers on both sides of streams, with no discharge into them",
     "A site-specific wildlife plan is required; elephants, pangolins and other Schedule-I species recorded",
-    "Compensatory afforestation within 3 years of Stage-II; reclamation from year 1",
-    "Mine layout cannot change without central approval",
-    "No public confirmation of Stage-II found"
+    "Mine layout cannot change without central approval"
    ],
    "kri": [
-    "Stage-II approval status",
-    "Open Stage-I compliance items",
+    "Open forest clearance compliance items",
+    "Compensatory afforestation progress against the Jan 2028 deadline",
     "Wildlife incidents near the site"
    ],
    "acts": [
-    "Confirm whether Stage-II has been granted",
+    "Track compliance with every forest clearance condition and file the annual reports on time",
     "Redesign water sourcing so it does not rely on Singada Jhor",
     "Assign an owner to compliance reporting"
    ],
    "src": [
+    "fctl",
+    "mclfc",
     "fc",
     "eia"
-   ]
+   ],
+   "changed": "2026-12-18"
   },
   {
    "id": 6,
@@ -292,13 +372,13 @@
    "sev": "Medium-High",
    "L": 3,
    "I": 4,
-   "trend": "Volatile",
+   "trend": "Improving",
    "owner": "Head - Contracts / Legal",
-   "why": "An MDO is paid per tonne. When Coal India holds high stock, MCL may slow the ramp-up. Coal India subsidiaries are also reviewing, and in one case ending, MDO and revenue-sharing contracts.",
+   "why": "An MDO is paid per tonne. Demand has recovered in FY27, which eases the near-term offtake worry, but Coal India subsidiaries are still reviewing, and in one case ending, MDO and revenue-sharing contracts.",
    "facts": [
-    "FY26: CIL production fell 1.6% to 768 Mt, its first fall in six years",
-    "CIL pithead stock hit a record 143 Mt; market share fell to about 73%",
-    "Sep 2026: power plants short of coal again, so demand swings both ways",
+    "FY26: CIL production fell 1.6% to 768 Mt and pithead stock hit a record 143 Mt",
+    "FY27 so far (Apr-Nov 2026): CIL offtake up 9.2% to 523.9 Mt; Nov 2026 offtake up 8.9%",
+    "Sep 2026: many power plants were short of coal",
     "13 Mar 2026: BCCL terminated the Loyabad revenue-sharing contract",
     "Apr 2026: ECL reviewed its MDO contracts"
    ],
@@ -312,11 +392,13 @@
     "Model revenue if early-year volumes run at 70% of plan (an illustrative scenario)"
    ],
    "src": [
+    "cilnov",
     "cil",
     "pc",
     "bccl",
     "ecl"
-   ]
+   ],
+   "changed": "2026-12-18"
   },
   {
    "id": 7,
@@ -471,6 +553,20 @@
   {
    "d": "Jan 2026",
    "t": "CRISIL: first coal in late FY27 or early FY28",
+   "k": 1
+  },
+  {
+   "d": "Jan 2025",
+   "t": "Final (Stage-II) forest clearance granted"
+  },
+  {
+   "d": "Dec 2025",
+   "t": "Lok Sabha answer: operations expected FY 2027-28",
+   "k": 1
+  },
+  {
+   "d": "Jul 2026",
+   "t": "ICRA: interest cover 0.9x; Subhadra capex about Rs 1,800 cr",
    "k": 1
   },
   {
