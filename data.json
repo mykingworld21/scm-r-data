@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "headline": "SCML has no revenue until first coal, and first coal depends on land and on funding that are largely outside its control. Risks 1, 2 and 3 need board attention now.",
  "kpis": [
   [
@@ -13,6 +13,13 @@
   ]
  ],
  "whatsnew": [
+  {
+   "date": "2026-12-21",
+   "title": "Fatal blast at an MDO-run mine puts private operators under scrutiny",
+   "text": "An explosion at ECL's Chinakuri mine, run by a private MDO, killed about 50 workers. ECL is moving to suspend that operator and will review its MDO contracts, and unions want private operators out, so SCML should expect closer safety audits and tougher scrutiny of the MDO model, even though Subhadra is an opencast mine.",
+   "risk": 8,
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/indian-coal-mine-disaster-prompts-review-of-private-mining-contracts"
+  },
   {
    "date": "2026-12-18",
    "title": "Funding risk raised to Critical",
@@ -162,6 +169,14 @@
   "cilnov": [
    "PSU Connect: Coal India Nov 2026 production and offtake",
    "https://www.psuconnect.in/psu-news/coal-india-november-2026-production-rises-4-7-to-71-2-mt-offtake-grows-8-9"
+  ],
+  "chinakuri": [
+   "Reuters via Free Malaysia Today: Chinakuri disaster prompts review of MDO contracts, 20 Dec 2026",
+   "https://www.freemalaysiatoday.com/category/world/2026/12/20/indian-coal-mine-disaster-prompts-review-of-private-mining-contracts"
+  ],
+  "mdodeaths": [
+   "Reuters via The Star: coal mine deaths rise as private operators enter sector, 17 Dec 2026",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/coal-mine-deaths-rise-in-india-as-more-private-operators-enter-sector"
   ]
  },
  "risks": [
@@ -380,7 +395,8 @@
     "FY27 so far (Apr-Nov 2026): CIL offtake up 9.2% to 523.9 Mt; Nov 2026 offtake up 8.9%",
     "Sep 2026: many power plants were short of coal",
     "13 Mar 2026: BCCL terminated the Loyabad revenue-sharing contract",
-    "Apr 2026: ECL reviewed its MDO contracts"
+    "Apr 2026: ECL reviewed its MDO contracts",
+    "20 Dec 2026: after the Chinakuri blast, ECL said it will review all its MDO arrangements; unions are calling for an end to private operators in state-owned mines"
    ],
    "kri": [
     "MCL offtake against the contract schedule",
@@ -392,13 +408,14 @@
     "Model revenue if early-year volumes run at 70% of plan (an illustrative scenario)"
    ],
    "src": [
+    "chinakuri",
     "cilnov",
     "cil",
     "pc",
     "bccl",
     "ecl"
    ],
-   "changed": "2026-12-18"
+   "changed": "2026-12-21"
   },
   {
    "id": 7,
@@ -437,7 +454,7 @@
    "sev": "Medium-High",
    "L": 3,
    "I": 4,
-   "trend": "Stable",
+   "trend": "Worsening",
    "owner": "Mine Manager / Head - Safety",
    "why": "A 25 MTPA opencast mine with three shifts, a large contractor workforce, heavy machinery and very high dumps carries real fatality risk. Local jobs are also a central demand in every Talcher R&R dispute.",
    "facts": [
@@ -445,13 +462,16 @@
     "330 days a year, 3 shifts a day",
     "About 11,520 t of explosives a year",
     "Jan 2026: contractor worker killed by a reversing tipper at Jayant OCP (DGMS alert)",
-    "Talcher has had fatal landslides and wall collapses in the past"
+    "Talcher has had fatal landslides and wall collapses in the past",
+    "Dec 2026: an explosion at ECL's Chinakuri underground mine, run by MDO Innovative Mining Projects, killed about 50 workers. ECL is seeking to suspend the contract and has ordered fresh safety audits; the coal ministry ordered a high-level inquiry",
+    "Reuters: nearly 100 coal miners died in India in 2026, almost triple 2022; contract workers were 65% of deaths in 2025"
    ],
    "kri": [
     "Lost-time injury frequency rate",
     "Near misses reported",
     "Slope and dump monitoring alerts",
-    "Share of local hires"
+    "Share of local hires",
+    "New DGMS or Coal India safety rules aimed at MDO-run mines"
    ],
    "acts": [
     "Set up the safety management plan and traffic code before mobilisation",
@@ -459,9 +479,12 @@
     "Make local hiring and training commitments"
    ],
    "src": [
+    "chinakuri",
+    "mdodeaths",
     "eia",
     "dgms"
-   ]
+   ],
+   "changed": "2026-12-21"
   },
   {
    "id": 9,
